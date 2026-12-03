@@ -1,6 +1,6 @@
-<p align="center"><img src="promo/hero_banner.jpg" alt="Xparrow: Gear up. Plan smart. Fly free." width="100%"></p>
+﻿<p align="center"><img src="promo/hero_banner.jpg" alt="Xparrow: Gear up. Plan smart. Fly free." width="100%"></p>
 
-# Xparrow 1.1.28
+# Xparrow 1.1.29
 
 **Gear up. Plan smart. Fly free.**
 
@@ -111,21 +111,21 @@ Want to try it first? **[Xparrow Lite](https://xparrow-lite.pages.dev)** runs in
 
 ## Download
 
-From **Releases** (v1.1.28):
+From **Releases** (v1.1.29):
 
-- `Xparrow-Setup-1.1.28.exe`: installer (Start menu shortcut, uninstaller). **Recommended:** it updates itself.
-- `Xparrow-Portable-1.1.28.exe`: portable. Run it from any folder. Nothing gets installed, and it does not update itself.
-- `latest.yml` and `Xparrow-Setup-1.1.28.exe.blockmap`: used by the built-in auto-update. You don't need to download them.
-- `SHA256SUMS.txt`: checksums. Check a download with `Get-FileHash .\Xparrow-Setup-1.1.28.exe` in PowerShell and compare.
+- `Xparrow-Setup-1.1.29.exe`: installer (Start menu shortcut, uninstaller). **Recommended:** it updates itself.
+- `Xparrow-Portable-1.1.29.exe`: portable. Run it from any folder. Nothing gets installed, and it does not update itself.
+- `latest.yml` and `Xparrow-Setup-1.1.29.exe.blockmap`: used by the built-in auto-update. You don't need to download them.
+- `SHA256SUMS.txt`: checksums. Check a download with `Get-FileHash .\Xparrow-Setup-1.1.29.exe` in PowerShell and compare.
 
-SHA256 (v1.1.28):
+SHA256 (v1.1.29):
 
 ```
-963dec1a38dbd1cb4197e2cb7ba5e80233e2ddd4356a9bbe28dfa992e820f2b6  Xparrow-Setup-1.1.28.exe
-b9d298e182ff178c891e1b7c341ea2ee657af7371b93083751e2ab8086f455bc  Xparrow-Portable-1.1.28.exe
+865b058ce97799dca984e3a65de1501800b2541b6bb38ee5af171655736c733f  Xparrow-Setup-1.1.29.exe
+aa41e1e4d47d63e56a909ceaa7e17bfba4d40b9d4c26deab5470bc5c52dd2f70  Xparrow-Portable-1.1.29.exe
 ```
 
-**Virus scan:** [VirusTotal scan of Xparrow-Setup-1.1.28.exe](https://www.virustotal.com/gui/file/963dec1a38dbd1cb4197e2cb7ba5e80233e2ddd4356a9bbe28dfa992e820f2b6): scan pending. Each new release is scanned too.
+**Virus scan:** [VirusTotal scan of Xparrow-Setup-1.1.29.exe](https://www.virustotal.com/gui/file/865b058ce97799dca984e3a65de1501800b2541b6bb38ee5af171655736c733f): scan pending. Each new release is scanned too.
 
 **Windows SmartScreen:** Xparrow isn't code-signed (signing certificates are expensive for a free fan project), so Windows may show *"Windows protected your PC"*. Click **More info > Run anyway**. Compare the checksum above first if you want to be sure the file is the real one.
 
@@ -133,8 +133,8 @@ b9d298e182ff178c891e1b7c341ea2ee657af7371b93083751e2ab8086f455bc  Xparrow-Portab
 
 - **From 1.1.14 on, updates install when it is safe.** Xparrow checks GitHub Releases when it starts and every two hours, and downloads a new version quietly. It installs after the app has been idle for about 10 minutes and Star Citizen is not running, or the next time you open Xparrow. A small **Update ready, restart now** button in the header lets you install immediately. It will not interrupt you mid-game and will not close Star Citizen. Your data, settings and session plan are kept.
 - **From 1.1.7 through 1.1.13:** those versions also update themselves, but they install the next time you quit Xparrow. After you reach 1.1.14, the safer install above takes over.
-- **Coming from 1.1.6 or older:** those versions can't update themselves. Download `Xparrow-Setup-1.1.28.exe` once and install it over your current version. Your data folder is kept and nothing has to be rebuilt. After that, updates are automatic.
-- **Weapons, Ship Loadout, Blueprints or Black Market said "failed to load" (404) on 1.1.6:** that version didn't include those data files. Install 1.1.28 and the pages load. No manual data pack is needed.
+- **Coming from 1.1.6 or older:** those versions can't update themselves. Download `Xparrow-Setup-1.1.29.exe` once and install it over your current version. Your data folder is kept and nothing has to be rebuilt. After that, updates are automatic.
+- **Weapons, Ship Loadout, Blueprints or Black Market said "failed to load" (404) on 1.1.6:** that version didn't include those data files. Install 1.1.29 and the pages load. No manual data pack is needed.
 
 ## First-run setup
 
@@ -239,7 +239,7 @@ Files on that list are left alone by every update. They also stop getting fixes,
 
 ## Troubleshooting
 
-- **Weapons, Ship Loadout, Blueprints or Black Market show "failed to load" / 404:** you're on 1.1.6 or older. Install `Xparrow-Setup-1.1.28.exe` over it. The missing data is added and nothing is rebuilt.
+- **Weapons, Ship Loadout, Blueprints or Black Market show "failed to load" / 404:** you're on 1.1.6 or older. Install `Xparrow-Setup-1.1.29.exe` over it. The missing data is added and nothing is rebuilt.
 - **Windows says "Windows protected your PC":** the app isn't code-signed. Click **More info > Run anyway** (see *Download*).
 - **Setup says it can't find the game:** browse to the folder that contains `Data.p4k` (usually `...\StarCitizen\LIVE`).
 - **Not enough disk space:** choose another drive in setup. Xparrow stops before a drive drops below its safety margin.
@@ -307,6 +307,14 @@ Xparrow extracts the ship from your `Data.p4k` (more than 100 GB) and builds the
 Yes. The tablet connects to Xparrow on your PC over your local network, so both must be on the same network, and Windows Firewall must allow Xparrow on private networks.
 
 ## Changelog
+
+### 1.1.29
+
+- **Tablet: Character and Ship pages for everyone.** Your worn armour on a 3D figure, injuries, fines, location and your ship's state, fed by the live game log through a small hidden reader the key helper starts by itself (read only, one small file, stops with the helper). The 3D figure and ship models are built from your own game files with **3D from my game files**; until then the pages show their data without the model.
+- **Outfits: Link to game outfit.** A switch next to the body type: while on, the app follows what you wear in game, and Lite and your phone follow through Sync devices. Switch it off to keep your own try-on outfit.
+- **Tablet: page flow and Hail.** Character on foot, Power when you board a ship, and the Hail screen opens when a hail comes in.
+- **Updates keep your links.** Tablet pairings, Lite links and Sync devices links are kept; the helper restarts once after the update. New devices still need a one-time code.
+- **Known limitations.** A new tablet or Lite device still needs a one-time code, QR code or Sync devices code from Settings. Ship models are built only when you press **3D from my game files** in the app; they are not built automatically.
 
 ### 1.1.28
 
