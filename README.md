@@ -125,7 +125,7 @@ SHA256 (v1.1.29):
 aa41e1e4d47d63e56a909ceaa7e17bfba4d40b9d4c26deab5470bc5c52dd2f70  Xparrow-Portable-1.1.29.exe
 ```
 
-**Virus scan:** [VirusTotal scan of Xparrow-Setup-1.1.29.exe](https://www.virustotal.com/gui/file/865b058ce97799dca984e3a65de1501800b2541b6bb38ee5af171655736c733f): scan pending. Each new release is scanned too.
+**Virus scan:** [VirusTotal scan of Xparrow-Setup-1.1.29.exe](https://www.virustotal.com/gui/file/865b058ce97799dca984e3a65de1501800b2541b6bb38ee5af171655736c733f): 0/44. No security vendors flagged this file as malicious. Each new release is scanned too.
 
 **Windows SmartScreen:** Xparrow isn't code-signed (signing certificates are expensive for a free fan project), so Windows may show *"Windows protected your PC"*. Click **More info > Run anyway**. Compare the checksum above first if you want to be sure the file is the real one.
 
