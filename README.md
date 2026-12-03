@@ -1,6 +1,6 @@
 <p align="center"><img src="promo/hero_banner.jpg" alt="Xparrow: Gear up. Plan smart. Fly free." width="100%"></p>
 
-# Xparrow 1.1.27
+# Xparrow 1.1.28
 
 **Gear up. Plan smart. Fly free.**
 
@@ -63,6 +63,7 @@ Want to try it first? **[Xparrow Lite](https://xparrow-lite.pages.dev)** runs in
 | **In-game overlay** — always-on-top while you play | ➖ | ✅ |
 | **Tablet MFD** — power, weapons, shields and fire mode, using your game binds | ➖ preview in Settings; ship control needs the app | ✅ full tablet, QR pairing, per-ship look and pips |
 | **Link Lite to the app** — live map, plan sync, MFD through the app | ✅ 6-character code in Settings | ✅ Settings → Link Xparrow Lite |
+| **Sync devices** — plan, loadouts, worn outfit and favourites on every device, no account | ✅ Sync devices button | ✅ Sync devices button (Outfits header) |
 | | **Data & Updates** | |
 | **Settings & Keybinding** — binds, curves and graphics, LIVE and PTU | ➖ | ✅ read from your game files |
 | **Joystick flight tester** — holographic ship, your binds and curves | ➖ | ✅ canyon, meteor dodge, orbit and maneuver drills |
@@ -110,21 +111,21 @@ Want to try it first? **[Xparrow Lite](https://xparrow-lite.pages.dev)** runs in
 
 ## Download
 
-From **Releases** (v1.1.27):
+From **Releases** (v1.1.28):
 
-- `Xparrow-Setup-1.1.27.exe`: installer (Start menu shortcut, uninstaller). **Recommended:** it updates itself.
-- `Xparrow-Portable-1.1.27.exe`: portable. Run it from any folder. Nothing gets installed, and it does not update itself.
-- `latest.yml` and `Xparrow-Setup-1.1.27.exe.blockmap`: used by the built-in auto-update. You don't need to download them.
-- `SHA256SUMS.txt`: checksums. Check a download with `Get-FileHash .\Xparrow-Setup-1.1.27.exe` in PowerShell and compare.
+- `Xparrow-Setup-1.1.28.exe`: installer (Start menu shortcut, uninstaller). **Recommended:** it updates itself.
+- `Xparrow-Portable-1.1.28.exe`: portable. Run it from any folder. Nothing gets installed, and it does not update itself.
+- `latest.yml` and `Xparrow-Setup-1.1.28.exe.blockmap`: used by the built-in auto-update. You don't need to download them.
+- `SHA256SUMS.txt`: checksums. Check a download with `Get-FileHash .\Xparrow-Setup-1.1.28.exe` in PowerShell and compare.
 
-SHA256 (v1.1.27):
+SHA256 (v1.1.28):
 
 ```
-e1a78ddde417fa0a1bd0eed02e08d726198c9670f83d0bda0a48de42247a5ea9  Xparrow-Setup-1.1.27.exe
-7b30f23e16c2664f89577cb186a721b96a3937311403d0c2aaba2ce6374eeb8f  Xparrow-Portable-1.1.27.exe
+963dec1a38dbd1cb4197e2cb7ba5e80233e2ddd4356a9bbe28dfa992e820f2b6  Xparrow-Setup-1.1.28.exe
+b9d298e182ff178c891e1b7c341ea2ee657af7371b93083751e2ab8086f455bc  Xparrow-Portable-1.1.28.exe
 ```
 
-**Virus scan:** [VirusTotal scan of Xparrow-Setup-1.1.27.exe](https://www.virustotal.com/gui/file/e1a78ddde417fa0a1bd0eed02e08d726198c9670f83d0bda0a48de42247a5ea9): 0 detections (checked Nov 26, 2026). Each new release is scanned too.
+**Virus scan:** [VirusTotal scan of Xparrow-Setup-1.1.28.exe](https://www.virustotal.com/gui/file/963dec1a38dbd1cb4197e2cb7ba5e80233e2ddd4356a9bbe28dfa992e820f2b6): scan pending. Each new release is scanned too.
 
 **Windows SmartScreen:** Xparrow isn't code-signed (signing certificates are expensive for a free fan project), so Windows may show *"Windows protected your PC"*. Click **More info > Run anyway**. Compare the checksum above first if you want to be sure the file is the real one.
 
@@ -132,8 +133,8 @@ e1a78ddde417fa0a1bd0eed02e08d726198c9670f83d0bda0a48de42247a5ea9  Xparrow-Setup-
 
 - **From 1.1.14 on, updates install when it is safe.** Xparrow checks GitHub Releases when it starts and every two hours, and downloads a new version quietly. It installs after the app has been idle for about 10 minutes and Star Citizen is not running, or the next time you open Xparrow. A small **Update ready, restart now** button in the header lets you install immediately. It will not interrupt you mid-game and will not close Star Citizen. Your data, settings and session plan are kept.
 - **From 1.1.7 through 1.1.13:** those versions also update themselves, but they install the next time you quit Xparrow. After you reach 1.1.14, the safer install above takes over.
-- **Coming from 1.1.6 or older:** those versions can't update themselves. Download `Xparrow-Setup-1.1.27.exe` once and install it over your current version. Your data folder is kept and nothing has to be rebuilt. After that, updates are automatic.
-- **Weapons, Ship Loadout, Blueprints or Black Market said "failed to load" (404) on 1.1.6:** that version didn't include those data files. Install 1.1.27 and the pages load. No manual data pack is needed.
+- **Coming from 1.1.6 or older:** those versions can't update themselves. Download `Xparrow-Setup-1.1.28.exe` once and install it over your current version. Your data folder is kept and nothing has to be rebuilt. After that, updates are automatic.
+- **Weapons, Ship Loadout, Blueprints or Black Market said "failed to load" (404) on 1.1.6:** that version didn't include those data files. Install 1.1.28 and the pages load. No manual data pack is needed.
 
 ## First-run setup
 
@@ -238,7 +239,7 @@ Files on that list are left alone by every update. They also stop getting fixes,
 
 ## Troubleshooting
 
-- **Weapons, Ship Loadout, Blueprints or Black Market show "failed to load" / 404:** you're on 1.1.6 or older. Install `Xparrow-Setup-1.1.27.exe` over it. The missing data is added and nothing is rebuilt.
+- **Weapons, Ship Loadout, Blueprints or Black Market show "failed to load" / 404:** you're on 1.1.6 or older. Install `Xparrow-Setup-1.1.28.exe` over it. The missing data is added and nothing is rebuilt.
 - **Windows says "Windows protected your PC":** the app isn't code-signed. Click **More info > Run anyway** (see *Download*).
 - **Setup says it can't find the game:** browse to the folder that contains `Data.p4k` (usually `...\StarCitizen\LIVE`).
 - **Not enough disk space:** choose another drive in setup. Xparrow stops before a drive drops below its safety margin.
@@ -306,6 +307,14 @@ Xparrow extracts the ship from your `Data.p4k` (more than 100 GB) and builds the
 Yes. The tablet connects to Xparrow on your PC over your local network, so both must be on the same network, and Windows Firewall must allow Xparrow on private networks.
 
 ## Changelog
+
+### 1.1.28
+
+- **Sync devices**: link the app with Xparrow Lite on your phone or another computer with a one-time code or QR code (no account). Your Session Plan, check-offs, saved loadouts, favourites, owned items, My Weapons, Wikelo and Blueprint counts, map favourites and the outfit you are wearing stay the same everywhere. Keybinds, tablet, overlay and anything PC-specific are never synced.
+- **Black Market**: the ranked runs under **Where to steal** have a **+ Plan** chip.
+- **Outfits**: armour whose sleeves, gloves or boots sit on helper joints (Markanda and others) shows complete; the BUL-H4 Stronghold arm armour no longer hangs out at shoulder height.
+- **Tablet**: zero-tap setup when you board (detects NAV / SCM, restores your pips and syncs the game once per mode); no more 1-pip shields or weapons after a stick switch; power layout checked against the game for every ship (one cell per pip for shields and quantum, coolers / radar / life support start full, Tumbril Cyclone TR fixed); quantum follows the game.
+- **Optional screen pip reader** (off by default, experimental): reads the ship's power screen from the game window and corrects the tablet's pips to match. No keys, no game memory, no files. On only when an empty `pipread.on` file is in the `mission-helper` folder.
 
 ### 1.1.27
 
