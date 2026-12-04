@@ -125,7 +125,7 @@ ddd70d79e73e09d822374ba159023ae44e333078d21daee3c102996d441e258a  Xparrow-Setup-
 403cb86d680a4a304e975f13fcc278bce3030dcf6804707381e5ca3930630929  Xparrow-Portable-1.1.30.exe
 ```
 
-**Virus scan:** [VirusTotal scan of Xparrow-Setup-1.1.30.exe](https://www.virustotal.com/gui/file/ddd70d79e73e09d822374ba159023ae44e333078d21daee3c102996d441e258a): scan pending.
+**Virus scan:** [VirusTotal scan of Xparrow-Setup-1.1.30.exe](https://www.virustotal.com/gui/file/ddd70d79e73e09d822374ba159023ae44e333078d21daee3c102996d441e258a): 0/46. No security vendors flagged this file as malicious.
 
 **Windows SmartScreen:** Xparrow isn't code-signed (signing certificates are expensive for a free fan project), so Windows may show *"Windows protected your PC"*. Click **More info > Run anyway**. Compare the checksum above first if you want to be sure the file is the real one.
 
