@@ -1,6 +1,6 @@
-﻿<p align="center"><img src="promo/hero_banner.jpg" alt="Xparrow: Gear up. Plan smart. Fly free." width="100%"></p>
+<p align="center"><img src="promo/hero_banner.jpg" alt="Xparrow: Gear up. Plan smart. Fly free." width="100%"></p>
 
-# Xparrow 1.1.30
+# Xparrow 1.1.31
 
 **Gear up. Plan smart. Fly free.**
 
@@ -8,18 +8,48 @@
 
 Xparrow is a fan-made desktop companion for Star Citizen. It shows outfits, weapons, ship loadouts, LIVE vs PTU changes, your session plan and a tablet MFD. Everything it shows is read from **your own** Star Citizen install on your PC.
 
-Want to try it first? **[Xparrow Lite](https://xparrow-lite.pages.dev)** runs in your browser, including on your phone — no download.
+<table>
+<tr><td width="50%"><img src="promo/t03_ship_loadout.jpg" width="100%" alt="Ship loadout in 3D"></td><td width="50%"><img src="promo/t12_ask_ptu.jpg" width="100%" alt="Outfit try-on and Ask SC"></td></tr>
+<tr><td width="50%"><img src="promo/overlay_ingame_1.jpg" width="100%" alt="In-game overlay"></td><td width="50%"><img src="promo/tablet_features.png" width="100%" alt="Tablet MFD"></td></tr>
+</table>
 
+**Install:** download **`Xparrow-Setup-1.1.31.exe`** from [Releases](https://github.com/BlackXparrow/xparrow/releases/latest), run it, and point Xparrow at your Star Citizen folder. Windows 10/11, free, auto-updates. Prefer to try first? **[Xparrow Lite](https://xparrow-lite.pages.dev)** runs in your browser, including on your phone — no download.
+
+**New in 1.1.31: Quick start.** In setup, pick **Quick start** and the app is ready in minutes: game data and item lists first, then armour, clothing and weapon 3D models build by themselves in the background, the first 10 ships build automatically and other ships build when you open them. Prefer everything at once? Pick **Full build** (recommended if you can wait; it can take several hours and runs at low priority). You can switch from Full build to Quick start mid-setup without losing anything already built.
+
+### Tablet MFD, live from your game
+
+Use a tablet or phone on your network as a cockpit screen: your character, your ship, power, flight controls, hails and the map, all from the live game.
+
+<p align="center"><img src="promo/holo_injury_scan.gif" width="320" alt="Tablet hologram: injury scan with the X-ray sweep"></p>
+<p align="center"><sub>When you are hurt, a scan sweeps up your hologram and shows the X-ray of the injured bones, tinted by severity.</sub></p>
+
+<table>
+<tr>
+<td width="33%" align="center"><img src="promo/tablet_character_onfoot.png" width="100%" alt="Tablet Character page on foot"><br><sub>Character on foot: vitals, outfit hologram and last ship</sub></td>
+<td width="33%" align="center"><img src="promo/tablet_character_injured.png" width="100%" alt="Tablet Character page, injured"><br><sub>Character when you are injured: health, heart rate and injury tiers</sub></td>
+<td width="33%" align="center"><img src="promo/tablet_ship.png" width="100%" alt="Tablet Ship page with a 3D model"><br><sub>Ship page with a 3D model, fuel, weapons and power</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center"><img src="promo/tablet_power.png" width="100%" alt="Tablet Power page"><br><sub>Power page, with centred icons and Ship Ctrl</sub></td>
+<td width="33%" align="center"><img src="promo/tablet_flight.png" width="100%" alt="Tablet Flight Instruments"><br><sub>Flight Instruments: landing gear, lights, doors, VTOL and IFCS</sub></td>
+<td width="33%" align="center"><img src="promo/tablet_hail.png" width="100%" alt="Tablet Hail Communications"><br><sub>Hail: Communications (hail target, hail station, dock)</sub></td>
+</tr>
+<tr>
+<td colspan="3" align="center"><img src="promo/tablet_map.png" width="50%" alt="Tablet map and location"><br><sub>Map and Location: Stanton, places and the mission tracker</sub></td>
+</tr>
+</table>
+
+<sub>Tablet screenshots at 1450×1008 (about 1.44:1).</sub>
 
 > Promo video (62 s): [xparrow_promo.mp4](https://github.com/BlackXparrow/xparrow/releases/download/v1.1.6/xparrow_promo.mp4): outfits, weapons with attachments, ships in 3D, LIVE vs PTU, session plan, damage viewer, live location on the map and the tablet MFD.
 
-## ✨ Xparrow Lite vs Xparrow App
+Free forever. If you like it, you can say thanks on **[Ko-fi](https://ko-fi.com/blackxparrow)** (totally optional).
 
-<p align="center">
-  <a href="https://xparrow-lite.pages.dev"><img src="https://img.shields.io/badge/Try_Xparrow_Lite-in_your_browser-c58bff?style=for-the-badge" alt="Try Xparrow Lite in your browser"></a>
-  &nbsp;
-  <a href="https://github.com/BlackXparrow/xparrow/releases/latest"><img src="https://img.shields.io/github/v/release/BlackXparrow/xparrow?style=for-the-badge&label=Download%20the%20App&color=2ea44f" alt="Download the App"></a>
-</p>
+<sub>Click a section below to open it.</sub>
+
+<details>
+<summary><b>Xparrow Lite vs Xparrow App: what is in each</b></summary>
 
 **Xparrow Lite** is the free browser version: no install, and it works on your phone. **Xparrow** (the Windows app) is the full desktop companion, with 3D, the in-game overlay, the tablet MFD and auto-update.
 
@@ -73,7 +103,10 @@ Want to try it first? **[Xparrow Lite](https://xparrow-lite.pages.dev)** runs in
 
 **Want everything?** [Get the full app](https://github.com/BlackXparrow/xparrow/releases/latest) — it's free.
 
-## Features
+</details>
+
+<details>
+<summary><b>Features, page by page</b></summary>
 
 | | |
 |---|---|
@@ -96,10 +129,13 @@ Want to try it first? **[Xparrow Lite](https://xparrow-lite.pages.dev)** runs in
 
 <p align="center">
 <img src="promo/t03_ship_loadout.jpg" width="49%"> <img src="promo/t12_ask_ptu.jpg" width="49%">
-<img src="promo/overlay_ingame_1.jpg" width="49%"> <img src="promo/tablet_mockup_makers.jpg" width="49%">
+<img src="promo/overlay_ingame_1.jpg" width="49%"> <img src="promo/tablet_features.png" width="49%">
 </p>
 
-## Gallery
+</details>
+
+<details>
+<summary><b>Gallery</b></summary>
 
 <table>
 <tr><td width="33%" align="center"><img src="promo/clips_session_plan.jpg" width="100%"><br><sub>Session Plan: what to get and where</sub></td><td width="33%" align="center"><img src="promo/clips_outfit_helmet.jpg" width="100%"><br><sub>Outfits: armor and helmets in 3D</sub></td><td width="33%" align="center"><img src="promo/clips_outfit_compare.jpg" width="100%"><br><sub>Outfit Compare</sub></td></tr>
@@ -109,23 +145,27 @@ Want to try it first? **[Xparrow Lite](https://xparrow-lite.pages.dev)** runs in
 <tr><td width="33%" align="center"><img src="promo/clips_blueprints.jpg" width="100%"><br><sub>Blueprints & Crafting</sub></td><td width="33%" align="center"><img src="promo/clips_wikelo.jpg" width="100%"><br><sub>Wikelo Emporium</sub></td><td width="33%" align="center"><img src="promo/clips_black_market.jpg" width="100%"><br><sub>Black Market</sub></td></tr>
 </table>
 
-## Download
 
-From **Releases** (v1.1.30):
+</details>
 
-- `Xparrow-Setup-1.1.30.exe`: installer (Start menu shortcut, uninstaller). **Recommended:** it updates itself.
-- `Xparrow-Portable-1.1.30.exe`: portable. Run it from any folder. Nothing gets installed, and it does not update itself.
-- `latest.yml` and `Xparrow-Setup-1.1.30.exe.blockmap`: used by the built-in auto-update. You don't need to download them.
-- `SHA256SUMS.txt`: checksums. Check a download with `Get-FileHash .\Xparrow-Setup-1.1.30.exe` in PowerShell and compare.
+<details>
+<summary><b>Download, checksums and updates</b></summary>
 
-SHA256 (v1.1.30):
+From **Releases** (v1.1.31):
+
+- `Xparrow-Setup-1.1.31.exe`: installer (Start menu shortcut, uninstaller). **Recommended:** it updates itself.
+- `Xparrow-Portable-1.1.31.exe`: portable. Run it from any folder. Nothing gets installed, and it does not update itself.
+- `latest.yml` and `Xparrow-Setup-1.1.31.exe.blockmap`: used by the built-in auto-update. You don't need to download them.
+- `SHA256SUMS.txt`: checksums. Check a download with `Get-FileHash .\Xparrow-Setup-1.1.31.exe` in PowerShell and compare.
+
+SHA256 (v1.1.31):
 
 ```
-ddd70d79e73e09d822374ba159023ae44e333078d21daee3c102996d441e258a  Xparrow-Setup-1.1.30.exe
-403cb86d680a4a304e975f13fcc278bce3030dcf6804707381e5ca3930630929  Xparrow-Portable-1.1.30.exe
+f019d534a81d93eaec19f60602452f6512ea84421b4575e4d196bed9c29f38d8  Xparrow-Setup-1.1.31.exe
+76192d99947d8c353f96d25c4a413b7bf852212db58af3fb1051c0a710b623ea  Xparrow-Portable-1.1.31.exe
 ```
 
-**Virus scan:** [VirusTotal scan of Xparrow-Setup-1.1.30.exe](https://www.virustotal.com/gui/file/ddd70d79e73e09d822374ba159023ae44e333078d21daee3c102996d441e258a): 0/46. No security vendors flagged this file as malicious.
+**Virus scan:** [VirusTotal scan of Xparrow-Setup-1.1.31.exe](https://www.virustotal.com/gui/file/f019d534a81d93eaec19f60602452f6512ea84421b4575e4d196bed9c29f38d8): scan pending.
 
 **Windows SmartScreen:** Xparrow isn't code-signed (signing certificates are expensive for a free fan project), so Windows may show *"Windows protected your PC"*. Click **More info > Run anyway**. Compare the checksum above first if you want to be sure the file is the real one.
 
@@ -133,25 +173,38 @@ ddd70d79e73e09d822374ba159023ae44e333078d21daee3c102996d441e258a  Xparrow-Setup-
 
 - **From 1.1.14 on, updates install when it is safe.** Xparrow checks GitHub Releases when it starts and every two hours, and downloads a new version quietly. It installs after the app has been idle for about 10 minutes and Star Citizen is not running, or the next time you open Xparrow. A small **Update ready, restart now** button in the header lets you install immediately. It will not interrupt you mid-game and will not close Star Citizen. Your data, settings and session plan are kept.
 - **From 1.1.7 through 1.1.13:** those versions also update themselves, but they install the next time you quit Xparrow. After you reach 1.1.14, the safer install above takes over.
-- **Coming from 1.1.6 or older:** those versions can't update themselves. Download `Xparrow-Setup-1.1.30.exe` once and install it over your current version. Your data folder is kept and nothing has to be rebuilt. After that, updates are automatic.
-- **Weapons, Ship Loadout, Blueprints or Black Market said "failed to load" (404) on 1.1.6:** that version didn't include those data files. Install 1.1.30 and the pages load. No manual data pack is needed.
+- **Coming from 1.1.6 or older:** those versions can't update themselves. Download `Xparrow-Setup-1.1.31.exe` once and install it over your current version. Your data folder is kept and nothing has to be rebuilt. After that, updates are automatic.
+- **Weapons, Ship Loadout, Blueprints or Black Market said "failed to load" (404) on 1.1.6:** that version didn't include those data files. Install 1.1.31 and the pages load. No manual data pack is needed.
 
-## First-run setup
+</details>
+
+<details>
+<summary><b>First-run setup, 3D model build options and requirements</b></summary>
 
 1. Start Xparrow. The setup window finds your Star Citizen install (for example `C:\Program Files\Roberts Space Industries\StarCitizen\LIVE`). Pick it or browse to it. A PTU install in the same StarCitizen folder is linked too, for the LIVE vs PTU compare.
 2. Pick a drive for Xparrow's data. It needs about **13 GB** when done and up to about **19 GB** while it builds.
-3. Xparrow reads your game files and builds its data. **This is slower than a normal download because it reads your own game files.** It can be paused and resumed.
-4. Ship 3D loads later, on demand. The first load takes a few minutes per ship and runs in the background at low priority.
+3. Choose how 3D models are built from your game files (see below).
+4. Xparrow reads your game files and builds its data. **This is slower than a normal download because it reads your own game files.** It can be paused and resumed.
 
 Your game files are only **read**, never changed. When the game updates, Xparrow notices the new build and refreshes its data.
 
 Since 1.1.7 the installer also ships the data that setup doesn't build from your game (weapons, ship loadouts, blueprints, Black Market, exploration, icons and more), so every tab works right after the first run. It only adds missing files and never overwrites your own.
 
-## Why it links your own game folders
+### Model build options (1.1.31)
+
+At first setup you can choose how Xparrow builds 3D models from your own game files.
+
+**Full build (recommended).** Let it cook: Xparrow builds all the models in one go. This can take several hours, depending on your PC. The work runs at low priority, so you can play Star Citizen while it finishes.
+
+If you decide partway through that you want to start using the app right away, you can switch to Quick start mid-setup. Everything already built is kept, the app is ready right away, and the remaining models finish automatically in the background, the same as Quick start: armour, clothing and weapon models build on their own, the first 10 ships build automatically, and the rest build when you click them.
+
+**Quick start.** The basics are ready in minutes. Armour, clothing and weapon models then build automatically in the background. The first 10 ships build automatically; the rest build when you click them. Anything you click jumps to the front of the line.
+
+### Why it links your own game folders
 
 Star Citizen's models, textures and data belong to Cloud Imperium Games. Xparrow **does not include or redistribute any of them**. The installer contains only Xparrow's own code. Everything you see is read locally from the game you installed, on your PC. Nothing is uploaded.
 
-## Requirements
+### Requirements
 
 - Windows 10 or 11, 64-bit.
 - Star Citizen installed (LIVE; PTU optional).
@@ -159,7 +212,10 @@ Star Citizen's models, textures and data belong to Cloud Imperium Games. Xparrow
 - A GPU with WebGL2. Any card that runs Star Citizen works.
 - Tablet MFD: a tablet or phone on the same network as the PC.
 
-## Tablet setup
+</details>
+
+<details>
+<summary><b>Tablet MFD: setup, how to use it, telemetry and keybinds</b></summary>
 
 1. On the PC, right-click the Xparrow tray icon and choose **Tablet pairing (QR)**.
 2. Scan the QR code with the tablet and open the page. Add it to the home screen for full screen.
@@ -168,9 +224,9 @@ Star Citizen's models, textures and data belong to Cloud Imperium Games. Xparrow
 
 Allow Xparrow through Windows Firewall on **private** networks when Windows asks.
 
-## How to use the tablet MFD
+### How to use the tablet MFD
 
-<p align="center"><img src="promo/tablet_drake.jpg" width="80%" alt="Tablet MFD, power screen (Drake theme)"></p>
+<p align="center"><img src="promo/tablet_power.png" width="80%" alt="Tablet MFD, Power page (Drake theme), with centred system icons and Ship Ctrl"></p>
 
 **How it works:** the tablet only presses the keybinds you set in Star Citizen, so it knows what it sent, not what the game currently shows (unless you turn on the optional [game telemetry](#optional-live-game-telemetry-since-1125)). There's a small learning curve. Once you've matched it to your ship, it's quick.
 
@@ -219,7 +275,10 @@ Since 1.1.5 every action the tablet presses or watches uses a **3-key keyboard c
 
 **All tablet binds are editable.** If one interferes with something, change it in Star Citizen's keybinding settings (or in Xparrow's Keybinding tab). The tablet always follows whatever your `actionmaps.xml` says. We recommend keeping them as combos of at least 3 keys.
 
-## Backup & Restore
+</details>
+
+<details>
+<summary><b>Backup, restore and locally customized files</b></summary>
 
 **Settings & Keybinding > About > App > Backup & Restore**
 
@@ -227,7 +286,7 @@ Since 1.1.5 every action the tablet presses or watches uses a **3-key keyboard c
 - **Restore** picks a backup folder, asks you to confirm, keeps a safety copy of what it replaces, and then reloads.
 - Game files are not part of the backup. Your `actionmaps.xml` backups stay in the Keybinding tab.
 
-## Keeping locally customized files
+### Keeping locally customized files
 
 If you edit one of Xparrow's own files in your data folder on purpose (for example a tweaked page or helper script), an app update would normally replace it with the new version. To keep your copy, create `_local_keep.json` in the data folder (the folder you picked during setup) with a list of paths relative to that folder:
 
@@ -237,9 +296,12 @@ If you edit one of Xparrow's own files in your data folder on purpose (for examp
 
 Files on that list are left alone by every update. They also stop getting fixes, so remove a line when you want the official version back. Game data, models and your settings are never replaced by app updates anyway.
 
-## Troubleshooting
+</details>
 
-- **Weapons, Ship Loadout, Blueprints or Black Market show "failed to load" / 404:** you're on 1.1.6 or older. Install `Xparrow-Setup-1.1.30.exe` over it. The missing data is added and nothing is rebuilt.
+<details>
+<summary><b>Troubleshooting</b></summary>
+
+- **Weapons, Ship Loadout, Blueprints or Black Market show "failed to load" / 404:** you're on 1.1.6 or older. Install `Xparrow-Setup-1.1.31.exe` over it. The missing data is added and nothing is rebuilt.
 - **Windows says "Windows protected your PC":** the app isn't code-signed. Click **More info > Run anyway** (see *Download*).
 - **Setup says it can't find the game:** browse to the folder that contains `Data.p4k` (usually `...\StarCitizen\LIVE`).
 - **Not enough disk space:** choose another drive in setup. Xparrow stops before a drive drops below its safety margin.
@@ -257,7 +319,10 @@ Files on that list are left alone by every update. They also stop getting fixes,
 - **Holding the master-mode button stopped switching NAV / SCM:** bind the tap actions *Cycle Master Mode* or *Set Master Mode NAV / SCM* in Star Citizen instead of the hold. With the Xparrow 3-key binds, tapping **NAV** or **SCM** on the tablet switches the game directly. The tablet notices a master-mode press within about 0.2 s.
 - **Tablet pips look wrong for a ship:** tap **MATCH** and set the columns to what the cockpit shows, or **Resync** to reset power in the game and on the tablet.
 
-## FAQ
+</details>
+
+<details>
+<summary><b>FAQ</b></summary>
 
 ### What Xparrow can do
 
@@ -306,7 +371,22 @@ Xparrow extracts the ship from your `Data.p4k` (more than 100 GB) and builds the
 **Does the tablet need the same Wi-Fi?**
 Yes. The tablet connects to Xparrow on your PC over your local network, so both must be on the same network, and Windows Firewall must allow Xparrow on private networks.
 
-## Changelog
+</details>
+
+<details>
+<summary><b>Changelog</b></summary>
+
+### 1.1.31
+
+- **Quick start (new first-run option).** Full build (recommended) builds all models in one go, at low priority, and can take several hours depending on the PC. Quick start has the basics ready in minutes, then builds armour, clothing and weapon models in the background, builds the first 10 ships automatically, and builds other ships when you click them. Anything you open jumps to the front of the line, and progress shows in a small pill. You can switch from Full build to Quick start mid-setup: work already done is kept. You can change it later in Settings > App or from the tray menu.
+- **Helmets, hats and eyewear build as 3D models.** Many of them are a single rigid mesh in the game files and were rejected as "validation: no skin". They now build like any other item. The female export is skipped for items that have no female variant, and the weapon-model backfill no longer stops with "step is not defined" when a listed weapon is missing.
+- **Tablet fits any screen size.** The MFD no longer zooms out or cuts off its side tabs on 1024-wide tablets, spacing scales on bigger screens, long ship and weapon names shrink or wrap instead of being cut, the Power readout fits its box, Power icons and labels are centred, and portrait mode shows a "turn the tablet sideways" notice.
+- **Tablet design pass.** Bigger touch targets on the Power and Flight pages (at least 44 px), a clearer header and footer, with SHIP CTRL highlighted like SCM, a visible keyboard focus ring, a 14 px minimum for small labels, readable off-state labels and lamps on the Flight page, more room above the IFCS title, and one "coming soon" style everywhere: full-strength text, a dashed outline, and the COMING SOON tag centred in its box.
+- **Tablet fixes.** One ship name everywhere (the same name the MFD uses), no stray dot in the Last ship line, the telemetry toast no longer sits on the footer line, the Location card buttons no longer cover the close button, a clearer pairing screen, and Configuration shows "coming soon" only once and the current Advanced HUD state.
+- **Tablet hologram stands in a relaxed idle pose straight away** instead of showing the rest A-pose for the first seconds.
+- **Desktop fixes.** Browser Back and Forward follow the pages you visited. The Ship Loadout link keeps the selected ship. The Settings & Keybinding step bar no longer covers the tool buttons. The Outfits toolbar and top bar fit at 1280 and 1400 wide. The character no longer vanishes when you switch body type. What's new no longer opens by itself. Layout fixes in Exploration, Compare, Loadout, Weapons, Wikelo, Black Market, Session Plan, Blueprints and on narrow windows.
+- **This page:** new tablet screenshots and the hologram injury scan.
+
 
 ### 1.1.30
 
@@ -314,6 +394,7 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 - **Blueprint rewards are marked as owned by themselves.** When a contract finishes and the game log says you received a blueprint, the key helper records it and the Crafting tab shows it as owned. It only adds, never removes.
 - **Map: places are marked visited after 5 minutes, and visited marks sync.** Staying at the same place for 5 minutes (from the live game log) marks it visited. Marks are only added, manual marking still works, and visited marks now go through Sync devices with the app, Xparrow Lite and your phone (Lite shows them once it has the matching Lite update).
 - **Updates keep your links.** Tablet pairings, Lite links and Sync devices links are kept; the helper restarts once after the update.
+
 
 ### 1.1.29
 
@@ -323,6 +404,10 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 - **Updates keep your links.** Tablet pairings, Lite links and Sync devices links are kept; the helper restarts once after the update. New devices still need a one-time code.
 - **Known limitations.** A new tablet or Lite device still needs a one-time code, QR code or Sync devices code from Settings. Ship models are built only when you press **3D from my game files** in the app; they are not built automatically.
 
+
+<details>
+<summary><b>Older versions (1.1.5 to 1.1.28)</b></summary>
+
 ### 1.1.28
 
 - **Sync devices**: link the app with Xparrow Lite on your phone or another computer with a one-time code or QR code (no account). Your Session Plan, check-offs, saved loadouts, favourites, owned items, My Weapons, Wikelo and Blueprint counts, map favourites and the outfit you are wearing stay the same everywhere. Keybinds, tablet, overlay and anything PC-specific are never synced.
@@ -331,11 +416,13 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 - **Tablet**: zero-tap setup when you board (detects NAV / SCM, restores your pips and syncs the game once per mode); no more 1-pip shields or weapons after a stick switch; power layout checked against the game for every ship (one cell per pip for shields and quantum, coolers / radar / life support start full, Tumbril Cyclone TR fixed); quantum follows the game.
 - **Optional screen pip reader** (off by default, experimental): reads the ship's power screen from the game window and corrects the tablet's pips to match. No keys, no game memory, no files. On only when an empty `pipread.on` file is in the `mission-helper` folder.
 
+
 ### 1.1.27
 
 - **In-app update prompt**: when a new version is found, a small Xparrow window says "New version available" with **Update** and **Later**. Update closes Xparrow (tray and helpers too), installs silently and opens Xparrow again by itself, with no extra prompts. Later keeps the normal install-when-you-close behaviour and asks again after a few hours and at the next start. It never appears while Star Citizen is running, and not in the portable build. The tablet also shows a small "update available" note.
 - **NAV and SCM pips come back when you switch with your stick or key binds**: after a switch the tablet now ignores the game's late power report until the ship has answered, so it can no longer overwrite what it just restored. Weapons, engines, shields and quantum on/off are remembered per mode.
 - **Tablet diagnostics stay on your PC**: the helper keeps a small local log of mode switches (tablet-diag.log in the helper folder, rotated at 1.5 MB). Nothing is sent anywhere and nothing is shown on screen.
+
 
 ### 1.1.26
 
@@ -343,6 +430,7 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 - **Turning the ship off and on keeps your pips**: power on, Flight ready and boarding no longer reset a ship that has a saved layout. Defaults only for a new ship or after Reset power (current mode only).
 - **Shields and every column can go lower**: the floor is 1 pip (it used to be the sum of the generators' minimums, e.g. 2), and tapping or dragging to 0 turns the column off.
 - **The tablet loads the newest MFD**: the tablet gateway sends the tablet scripts with no-cache.
+
 
 ### 1.1.25
 
@@ -352,6 +440,7 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 - **Maker logos** for Argo, Banu, Gatac and Tumbril under the tablet header.
 - **Fix**: the tablet top bar says XPARROW TABLET.
 
+
 ### 1.1.24
 
 - **Tablet power pips start where the game starts them**: on power-on and Reset power the tablet uses the game's own default distribution (minimums, coolers at least half, weapons/engines/shields half their pool, the rest to radar; life support on).
@@ -359,16 +448,19 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 - **Resync and Sync only touch weapons, engines and shields**: no Reset power press, so coolers, life support and radar stay put. They wait for queued presses, lower all three first, then raise each from its real minimum.
 - **About shows the version again**.
 
+
 ### 1.1.23
 
 - **Tablet / MFD presses say "Not sent" when Windows blocks them**: if Star Citizen runs as administrator and Xparrow doesn't, Windows drops the keys without an error. Xparrow now checks first and the tablet says how to fix it (turn off "Run as administrator" for Star Citizen and the RSI Launcher, or run Xparrow as administrator too).
 - **Key helper starts through the admin task when you have it**: with the "Xparrow Mission Helper (admin)" scheduled task, Xparrow starts the key helper through it and waits, instead of sometimes starting a normal copy first. An older key helper is closed once on the first start after the update.
 - **Tablet pips move only after the game took the press**: pips, the output counter and power on/off change one confirmed press at a time; a refused press keeps the last confirmed value.
 
+
 ### 1.1.22
 
 - **Outfit syncs with Xparrow Lite**: with Lite linked, the outfit on your character syncs both ways between the app and Lite's Outfits tab, last change wins (like the session plan).
 - **Lite's map follows the app's map position**: your last /showlocation fix and route show in Lite even when the game is closed.
+
 
 ### 1.1.21
 
@@ -376,27 +468,33 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 - **Inmate Worksuit is no longer a standalone suit**: armour goes on top of it. Flight suits and BUL-H4 stay standalone.
 - **Blueprints data update fix**: ship-component blueprints get their real names and mission counts.
 
+
 ### 1.1.20
 
 - **Fixed the Ship Loadout page going blank or freezing when switching 3D ship models.** A leftover or damaged model file could be loaded over and over until the 3D view crashed. Missing or bad models now show a clean placeholder, and the stats and loadout stay usable. Switching ships quickly cancels the previous load, and if the 3D view ever crashes the window reloads itself.
+
 
 ### 1.1.19
 
 - **Fixed Xparrow closing by itself a few seconds after opening (a leftover update was being reinstalled).** Opening the app no longer silently quits to run an installer. Leftover or same-version update files are removed on startup, and a real newer update is installed when you close Xparrow (or when you choose Install, which shows the installer window).
 
+
 ### 1.1.18
 
 - **Fixed a brief console window flash; background helpers now always run hidden.** The live-position helper is only restarted when it is actually down, and it is started directly rather than through a `.cmd` file. A release check fails the build if any helper would launch a visible console.
+
 
 ### 1.1.17
 
 - **Live position works automatically** on every install, including when Star Citizen is on a custom path such as `E:\\RSI\\StarCitizen\\LIVE`. Xparrow finds `Game.log` itself, keeps the helper running, and the map follows you from the game's own log. If you type `/showlocation` in chat, the game copies the coordinates itself and the map updates. Settings has a last-resort folder picker if the game still can't be found.
 - **Item pictures** now show on the Items cards even when an existing catalog is missing thumbnail paths, or when some thumbnail files were never copied to the data folder. On every launch, missing bundled files are copied (existing files are not overwritten), empty or broken `item.thumb` fields are filled when the matching picture is on disk, and the Items grid can fall back to `thumbs/sc/{id}.webp`.
 
+
 ### 1.1.16
 
 - **Outfits loads again** on installs whose item list was built by an older updater (missing maker names and presets), instead of stopping with "Cannot read properties of undefined (reading 'SC-CLDA')". Missing optional data is handled safely, and the missing maker names, presets and ships are filled in from the bundled data on first launch (your catalog is backed up to `_backup` first; items are not changed).
 - **The public tablet page** is refreshed with app updates on installs where it was being skipped.
+
 
 ### 1.1.15
 
@@ -404,12 +502,14 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 - **App updates land more reliably.** After an installer run, Xparrow waits for its bundled viewer before refreshing app code and logs the path it checked. `index.html` and `main-*.js` are always refreshed (unless they are a private keep). The version stamp is written only after a successful refresh. HTML, JSON and assets are served without being cached, and the HTTP cache is cleared after a code refresh.
 - **Renderer errors** (console errors, unhandled rejections and failed requests) are written to `xparrow.log`, rate-limited and without personal data, so a stuck tab is easier to diagnose. DevTools stays off in packaged builds.
 
+
 ### 1.1.14
 
 - **Updates install when it is safe:** Xparrow checks at start and every two hours, downloads quietly, and installs after about 10 minutes idle when Star Citizen is not running, or the next time you open the app. A small **Update ready, restart now** button is in the header. It will not interrupt you mid-game and will not close Star Citizen.
 - **About** always shows the real running app version.
 - **Kept local customizations** no longer freeze old app code. When a new version is newer than the version a kept file was made for, that file is refreshed. Private tablet files you kept locally are never overwritten and are never included in the app download.
 - **Ship hangar backgrounds** are included, and ships in the 3D viewer still sit on the floor, with a more reliable landing-gear / gear-door check.
+
 
 ### 1.1.13
 
@@ -419,6 +519,7 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 - **Ship-model fixes:** the Avenger Stalker's ghost landing-gear mesh is dropped, guns on the Eclipse and the 890 Jump can be swapped in the loadout, and broken leftover parts and windows are cleaned up.
 - **Existing ship models are re-checked automatically** in the background after this update. Originals are backed up first, and a model is only replaced when the check improves it.
 
+
 ### 1.1.12
 
 - **Outfits on a new install** now loads the item list and filters from a catalog included in the installer. If that data is missing, you get a clear message and a **Try again** button instead of a spinner that never ends.
@@ -427,9 +528,11 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 - **Ship-model fixes**, and **Rebuild 3D** and **Low detail** now sit with the other model buttons at the top right of the loadout page.
 - **The desktop shortcut is kept** when the app updates itself.
 
+
 ### 1.1.11
 
 - **Big ships like the Galaxy** now build on PCs with less memory: an automatic light build when free RAM is under 20 GB, an auto-retry if memory runs out, a **Low detail** button, and a clear message.
+
 
 ### 1.1.10
 
@@ -437,11 +540,13 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 - **Rebuild 3D** can force a re-export from your game files.
 - **Fresh installs** no longer think ships have models they don't.
 
+
 ### 1.1.9
 
 - **App files now refresh automatically** after an update, including installs where 1.1.8 left the old viewer in place. Nothing to copy by hand.
 - **Ground-vehicle MFD switching** on the tablet.
 - About shows the installed app version.
+
 
 ### 1.1.8
 
@@ -455,6 +560,7 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 - **Asset files are no longer cached for an hour**, so updates show up as soon as you reload.
 - About shows 1.1.8.
 
+
 ### 1.1.7
 
 - **Every tab works on a fresh install:** the installer now includes the weapons, ship loadout, blueprint, Black Market, exploration, Wikelo, reputation, PTU and icon data that setup doesn't build from the game files. A 1.1.6 install with empty pages only needs 1.1.7 installed over it.
@@ -464,6 +570,7 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 - **Weapon paint layers** (camo, blend maps, logo stencils) now build on every PC.
 - **Keep locally customized files** across updates with `_local_keep.json`.
 - About shows 1.1.7.
+
 
 ### 1.1.6
 
@@ -477,15 +584,17 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 - Exploration map: linked maps and **Locate**.
 - About shows 1.1.6.
 
+
 ### 1.1.5
 
 - Weapons Compare rework, faster 3D redraw when switching tabs, 3-key tablet binds by default.
 
-## Support
+</details>
 
-Xparrow is 100% free and always will be. If you'd like to say thanks, you can leave a one-off tip on [Ko-fi](https://ko-fi.com/blackxparrow). Totally optional.
+</details>
 
-## Credits and licences
+<details>
+<summary><b>Credits and licences</b></summary>
 
 Credits match the in-app **Settings & Keybinding > About** list.
 
@@ -504,6 +613,8 @@ Credits match the in-app **Settings & Keybinding > About** list.
 - Built with Electron, Three.js, Vite and glTF-Transform. Their licences are included in the app.
 - Music: provided by the Xparrow team.
 - This is an unofficial Star Citizen fan project, not affiliated with the Cloud Imperium group of companies. All content not authored by its host or users is property of its respective owners. Official site: [robertsspaceindustries.com](https://robertsspaceindustries.com).
+
+</details>
 
 ## Disclaimer
 
