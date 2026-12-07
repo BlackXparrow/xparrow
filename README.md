@@ -1,6 +1,6 @@
 <p align="center"><img src="promo/hero_banner.jpg" alt="Xparrow: Gear up. Plan smart. Fly free." width="100%"></p>
 
-# Xparrow 1.1.31
+# Xparrow 1.1.32
 
 **Gear up. Plan smart. Fly free.**
 
@@ -13,9 +13,11 @@ Xparrow is a fan-made desktop companion for Star Citizen. It shows outfits, weap
 <tr><td width="50%"><img src="promo/overlay_ingame_1.jpg" width="100%" alt="In-game overlay"></td><td width="50%"><img src="promo/tablet_features.png" width="100%" alt="Tablet MFD"></td></tr>
 </table>
 
-**Install:** download **`Xparrow-Setup-1.1.31.exe`** from [Releases](https://github.com/BlackXparrow/xparrow/releases/latest), run it, and point Xparrow at your Star Citizen folder. Windows 10/11, free, auto-updates. Prefer to try first? **[Xparrow Lite](https://xparrow-lite.pages.dev)** runs in your browser, including on your phone — no download.
+**Install:** download **`Xparrow-Setup-1.1.32.exe`** from [Releases](https://github.com/BlackXparrow/xparrow/releases/latest), run it, and point Xparrow at your Star Citizen folder. Windows 10/11, free, auto-updates. Prefer to try first? **[Xparrow Lite](https://xparrow-lite.pages.dev)** runs in your browser, including on your phone — no download.
 
-**New in 1.1.31: Quick start.** In setup, pick **Quick start** and the app is ready in minutes: game data and item lists first, then armour, clothing and weapon 3D models build by themselves in the background, the first 10 ships build automatically and other ships build when you open them. Prefer everything at once? Pick **Full build** (recommended if you can wait; it can take several hours and runs at low priority). You can switch from Full build to Quick start mid-setup without losing anything already built.
+**New in 1.1.32:** the Settings > Test page now sees every joystick (the stick reader restarts itself if it goes quiet, and each stick shows Reports/s), the map can show real planet and moon textures (VerseGuide, maps by Cpt. BA), tap a mission in the map's Blueprints list for its details and an **Add to plan** button, place cards show services, faction and threat level, and the tablet has a redesigned header and bottom bar.
+
+**Quick start (since 1.1.31).** In setup, pick **Quick start** and the app is ready in minutes: game data and item lists first, then armour, clothing and weapon 3D models build by themselves in the background, the first 10 ships build automatically and other ships build when you open them. Prefer everything at once? Pick **Full build** (recommended if you can wait; it can take several hours and runs at low priority). You can switch from Full build to Quick start mid-setup without losing anything already built.
 
 ### Tablet MFD, live from your game
 
@@ -31,12 +33,15 @@ Use a tablet or phone on your network as a cockpit screen: your character, your 
 <td width="33%" align="center"><img src="promo/tablet_ship.png" width="100%" alt="Tablet Ship page with a 3D model"><br><sub>Ship page with a 3D model, fuel, weapons and power</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="promo/tablet_power.png" width="100%" alt="Tablet Power page"><br><sub>Power page, with centred icons and Ship Ctrl</sub></td>
+<td width="33%" align="center"><img src="promo/tablet_power.png" width="100%" alt="Tablet Power page"><br><sub>Power page with the new header and Ship Ctrl</sub></td>
 <td width="33%" align="center"><img src="promo/tablet_flight.png" width="100%" alt="Tablet Flight Instruments"><br><sub>Flight Instruments: landing gear, lights, doors, VTOL and IFCS</sub></td>
 <td width="33%" align="center"><img src="promo/tablet_hail.png" width="100%" alt="Tablet Hail Communications"><br><sub>Hail: Communications (hail target, hail station, dock)</sub></td>
 </tr>
 <tr>
 <td colspan="3" align="center"><img src="promo/tablet_map.png" width="50%" alt="Tablet map and location"><br><sub>Map and Location: Stanton, places and the mission tracker</sub></td>
+</tr>
+<tr>
+<td colspan="3" align="center"><img src="promo/app_mission_details.jpg" width="80%" alt="Exploration map with mission details"><br><sub>New in 1.1.32: tap a mission in the map's Blueprints list for its giver, type, system, pay and blueprint rewards, with Add to plan</sub></td>
 </tr>
 </table>
 
@@ -151,21 +156,21 @@ Free forever. If you like it, you can say thanks on **[Ko-fi](https://ko-fi.com/
 <details>
 <summary><b>Download, checksums and updates</b></summary>
 
-From **Releases** (v1.1.31):
+From **Releases** (v1.1.32):
 
-- `Xparrow-Setup-1.1.31.exe`: installer (Start menu shortcut, uninstaller). **Recommended:** it updates itself.
-- `Xparrow-Portable-1.1.31.exe`: portable. Run it from any folder. Nothing gets installed, and it does not update itself.
-- `latest.yml` and `Xparrow-Setup-1.1.31.exe.blockmap`: used by the built-in auto-update. You don't need to download them.
-- `SHA256SUMS.txt`: checksums. Check a download with `Get-FileHash .\Xparrow-Setup-1.1.31.exe` in PowerShell and compare.
+- `Xparrow-Setup-1.1.32.exe`: installer (Start menu shortcut, uninstaller). **Recommended:** it updates itself.
+- `Xparrow-Portable-1.1.32.exe`: portable. Run it from any folder. Nothing gets installed, and it does not update itself.
+- `latest.yml` and `Xparrow-Setup-1.1.32.exe.blockmap`: used by the built-in auto-update. You don't need to download them.
+- `SHA256SUMS.txt`: checksums. Check a download with `Get-FileHash .\Xparrow-Setup-1.1.32.exe` in PowerShell and compare.
 
-SHA256 (v1.1.31):
+SHA256 (v1.1.32):
 
 ```
-f019d534a81d93eaec19f60602452f6512ea84421b4575e4d196bed9c29f38d8  Xparrow-Setup-1.1.31.exe
-76192d99947d8c353f96d25c4a413b7bf852212db58af3fb1051c0a710b623ea  Xparrow-Portable-1.1.31.exe
+e415d1567b0de230b3fe0782be9f0e7ccd5361d458575a0c63fa3eb1221b1d73  Xparrow-Setup-1.1.32.exe
+158663cab2d96f57347e4c39523299ed63cac356055f805b640018eb7df1c3b9  Xparrow-Portable-1.1.32.exe
 ```
 
-**Virus scan:** [VirusTotal scan of Xparrow-Setup-1.1.31.exe](https://www.virustotal.com/gui/file/f019d534a81d93eaec19f60602452f6512ea84421b4575e4d196bed9c29f38d8): 0/46 security vendors flagged this file (scanned 2026-12-04).
+**Virus scan:** [VirusTotal scan of Xparrow-Setup-1.1.32.exe](https://www.virustotal.com/gui/file/e415d1567b0de230b3fe0782be9f0e7ccd5361d458575a0c63fa3eb1221b1d73): 0/47 security vendors flagged this file (scanned 2026-12-07).
 
 **Windows SmartScreen:** Xparrow isn't code-signed (signing certificates are expensive for a free fan project), so Windows may show *"Windows protected your PC"*. Click **More info > Run anyway**. Compare the checksum above first if you want to be sure the file is the real one.
 
@@ -173,8 +178,8 @@ f019d534a81d93eaec19f60602452f6512ea84421b4575e4d196bed9c29f38d8  Xparrow-Setup-
 
 - **From 1.1.14 on, updates install when it is safe.** Xparrow checks GitHub Releases when it starts and every two hours, and downloads a new version quietly. It installs after the app has been idle for about 10 minutes and Star Citizen is not running, or the next time you open Xparrow. A small **Update ready, restart now** button in the header lets you install immediately. It will not interrupt you mid-game and will not close Star Citizen. Your data, settings and session plan are kept.
 - **From 1.1.7 through 1.1.13:** those versions also update themselves, but they install the next time you quit Xparrow. After you reach 1.1.14, the safer install above takes over.
-- **Coming from 1.1.6 or older:** those versions can't update themselves. Download `Xparrow-Setup-1.1.31.exe` once and install it over your current version. Your data folder is kept and nothing has to be rebuilt. After that, updates are automatic.
-- **Weapons, Ship Loadout, Blueprints or Black Market said "failed to load" (404) on 1.1.6:** that version didn't include those data files. Install 1.1.31 and the pages load. No manual data pack is needed.
+- **Coming from 1.1.6 or older:** those versions can't update themselves. Download `Xparrow-Setup-1.1.32.exe` once and install it over your current version. Your data folder is kept and nothing has to be rebuilt. After that, updates are automatic.
+- **Weapons, Ship Loadout, Blueprints or Black Market said "failed to load" (404) on 1.1.6:** that version didn't include those data files. Install 1.1.32 and the pages load. No manual data pack is needed.
 
 </details>
 
@@ -190,7 +195,7 @@ Your game files are only **read**, never changed. When the game updates, Xparrow
 
 Since 1.1.7 the installer also ships the data that setup doesn't build from your game (weapons, ship loadouts, blueprints, Black Market, exploration, icons and more), so every tab works right after the first run. It only adds missing files and never overwrites your own.
 
-### Model build options (1.1.31)
+### Model build options (since 1.1.31)
 
 At first setup you can choose how Xparrow builds 3D models from your own game files.
 
@@ -301,7 +306,7 @@ Files on that list are left alone by every update. They also stop getting fixes,
 <details>
 <summary><b>Troubleshooting</b></summary>
 
-- **Weapons, Ship Loadout, Blueprints or Black Market show "failed to load" / 404:** you're on 1.1.6 or older. Install `Xparrow-Setup-1.1.31.exe` over it. The missing data is added and nothing is rebuilt.
+- **Weapons, Ship Loadout, Blueprints or Black Market show "failed to load" / 404:** you're on 1.1.6 or older. Install `Xparrow-Setup-1.1.32.exe` over it. The missing data is added and nothing is rebuilt.
 - **Windows says "Windows protected your PC":** the app isn't code-signed. Click **More info > Run anyway** (see *Download*).
 - **Setup says it can't find the game:** browse to the folder that contains `Data.p4k` (usually `...\StarCitizen\LIVE`).
 - **Not enough disk space:** choose another drive in setup. Xparrow stops before a drive drops below its safety margin.
@@ -375,6 +380,19 @@ Yes. The tablet connects to Xparrow on your PC over your local network, so both 
 
 <details>
 <summary><b>Changelog</b></summary>
+
+### 1.1.32
+
+- **Joystick test sees every stick.** Settings > Test now shows a left stick that is connected but was not passing on movement. The input helper's stick reader restarts itself if it ever goes quiet, and each stick card shows Reports/s, so "no input" and "idle" can be told apart. The Test ship now starts with the camera behind it, looking forward along the nose.
+- **Real planet textures on the map.** Planets and moons in Stanton, Pyro and Nyx can show real-colour surface textures (VerseGuide, maps by Cpt. BA), shading with contour lines, or none. A softer version ships with the app; the sharp detail downloads for a body when you zoom in, or all at once with "Download all sharp textures".
+- **Map: mission details.** Tap a mission in the map's Blueprints list to see its details (giver, type, system, pay, rank and blueprint rewards) with an **Add to plan** button. One Blueprints tab with All, Missions and Materials chips.
+- **Map: place cards** show services, the controlling faction and the threat level where known, and real body portraits. The X button closes place details and returns to the Places list. Quantum route and search lists stay open until you pick, click outside or press Esc. Double-click a planet or moon to open the globe. One search, one status chip and a follow button.
+- **Session plan bundles and inventory.** Plan bundles and an **Add to inventory** button with a My Inventory tab.
+- **Tablet header and bottom bar** redesigned to match, with one header state, a 72 px SHIP CTRL button, a two-finger swipe across in-ship pages and a compact tag for coming-soon items.
+- **Tablet connection fix.** The tablet and its Map tab share live streams, so pictures and scripts no longer wait behind open connections.
+- **Outfits** follow the game's body type both ways (From game or Manual), and weapon compare shows a per-pane error with Retry.
+- **Desktop design pass.** Larger click targets, one focus ring and a pressed state, better text contrast, icon hints on hover and focus, the Wikelo toolbar fits the full width, and the Ask chat and the menu button next to Map work again.
+- **This page:** new Power, Flight and Hail tablet screenshots with the new header, a mission details screenshot, and the VerseGuide and UEX credits.
 
 ### 1.1.31
 
@@ -608,6 +626,8 @@ Credits match the in-app **Settings & Keybinding > About** list.
 - Community FPS and ship guides cited in presets: bustedloops, expcarry, r/starcitizen, MMOPIXEL.
 - [Star Citizen Wiki API](https://api.star-citizen.wiki) — structured `personal_weapon` JSON used only to fill RPM and spread fields that were still class defaults after the game-file extract, and to record mismatches. Game-file values are never overwritten. Their site design and other media are not used.
 - [Star Citizen Wiki API](https://api.star-citizen.wiki) — ship power data (`power.generation_segments`) used for the tablet's usable pips per ship (`power_budget.v1.json`), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Thanks to the Star Citizen Wiki team.
+- **VerseGuide** ([verseguide.com](https://verseguide.com/tools/textures)) — planet surface textures (maps by Cpt. BA).
+- **UEX Corp** ([uexcorp.space](https://uexcorp.space)) — public API used for place services the game files do not list (refuel, repair), armistice and monitored zones, and as a fallback for the controlling faction shown on the place card. Threat labels are derived by Xparrow from the faction.
 - Game data comes from your own local Star Citizen install; trade prices are UEX community reports.
 - 3D export uses **StarBreaker** (`starbreaker_msvc.exe`), MIT licence. Its licence and notice ship in `tools/starbreaker/` (LICENSE, NOTICE). Thanks to its authors.
 - Built with Electron, Three.js, Vite and glTF-Transform. Their licences are included in the app.
